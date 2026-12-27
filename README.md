@@ -12,7 +12,7 @@
 
 
 # 🧪 Also Tried
-<img alt="tried skills" src="https://skillicons.dev/icons?theme=dark&perline=14&i=java,kotlin,swift,ruby,powershell,tailwind,threejs,flutter,mysql,mongodb,dynamodb,azure,cloudflare,terraform,ansible,vitest,sentry,gitlab,vim,pytorch,sklearn,figma,blender,unity,raspberrypi" />
+<img alt="tried skills" src="https://skillicons.dev/icons?theme=dark&perline=13&i=java,kotlin,swift,ruby,powershell,tailwind,threejs,flutter,mysql,mongodb,dynamodb,azure,cloudflare,terraform,ansible,vitest,sentry,gitlab,vim,pytorch,sklearn,figma,blender,unity,raspberrypi" />
 <br>
 
 
