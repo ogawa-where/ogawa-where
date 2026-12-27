@@ -7,7 +7,7 @@
 
 
 # 🌱 Skills
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=15&i=py,ts,js,bash,html,css,react,nextjs,vue,nuxtjs,vite,nodejs,fastapi,django,wordpress,postgres,sqlite,aws,docker,nginx,githubactions,selenium,npm,pnpm,anaconda,git,github,windows,apple,linux,ubuntu,vscode,emacs,matlab,latex,md,notion,obsidian,gmail,discord,twitter,linkedin,instagram" />
+<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=15&i=py,ts,js,bash,html,css,react,nextjs,vue,nuxtjs,vite,nodejs,fastapi,django,wordpress,postgres,sqlite,aws,docker,nginx,githubactions,selenium,npm,pnpm,anaconda,git,github,windows,apple,linux,ubuntu,vscode,emacs,matlab,latex,md,notion,obsidian,discord,twitter,linkedin,instagram" />
 <br>
 
 
